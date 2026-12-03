@@ -32,4 +32,5 @@
   enableAudioEditing = true;
   enableZotero = true;
   enableCalibre = true;
+  enableObsStudioIntel = true;
 }

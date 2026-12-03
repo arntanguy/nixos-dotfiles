@@ -28,7 +28,8 @@
     ++ lib.optional globals.enableBitwarden ./bw.nix # den: moved
     ++ lib.optional globals.enableAudioEditing ./audio.nix # den: moved
     ++ lib.optional globals.enableZotero ./zotero.nix # den: moved
-    ++ lib.optional globals.enableCalibre ./calibre.nix; # den: moved
+    ++ lib.optional globals.enableCalibre ./calibre.nix # den: moved
+    ++ lib.optional globals.enableObsStudioIntel ./obs-studio.nix;
   # ++ lib.optional globals.enableDavinciResolve ./davinci-resolve.nix;
 
   dconf.settings = {
@@ -61,9 +62,6 @@
     go.enable = true;
     bash.enable = true;
     zoxide.enable = true;
-    obs-studio.enable = true;
-    obs-studio.plugins = [ pkgs.obs-studio-plugins.wlrobs ];
-
   };
 
   services.awww.enable = true;
